@@ -1,6 +1,6 @@
 # ResCafeQR Staff for Android
 
-[**Download the latest APK**](https://github.com/puuq/rescafeqr-staff-downloads/releases/latest/download/ResCafeQR-Staff.apk) · [Try the live demo](https://rescafeqr.com/#demo) · [Request free setup](https://rescafeqr.com/request-setup)
+[**Download the latest APK**](https://github.com/puuq/rescafeqr-staff/releases/latest/download/ResCafeQR-Staff.apk) · [Try the live demo](https://rescafeqr.com/#demo) · [Request free setup](https://rescafeqr.com/request-setup)
 
 ResCafeQR helps cafés in Nepal put their menu on every table. Guests scan a QR code to browse the menu and call a waiter. Staff can use the Android app to receive waiter calls, take orders, send them to the kitchen, and record payments at checkout.
 
@@ -18,4 +18,4 @@ ResCafeQR helps cafés in Nepal put their menu on every table. Guests scan a QR 
 3. Open **ResCafeQR Staff** and sign in with the ResCafeQR account your café provided.
 4. Allow notifications, go **On duty** in **Phone alerts**, and use **Send test alert** to check your phone before service.
 
-For a new APK version, use the same link and install it over the existing app. Check [Releases](https://github.com/puuq/rescafeqr-staff-downloads/releases) for version notes.
+For a new APK version, use the same link and install it over the existing app. Check [Releases](https://github.com/puuq/rescafeqr-staff/releases) for version notes.
